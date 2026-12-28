@@ -1,0 +1,12 @@
+{
+  "name": "social-media-tracking-dashboard",
+  "private": true,
+  "type": "module",
+  "description": "Password-protected 3D social media tracking dashboard for Vercel",
+  "scripts": {
+    "test": "node --test tests/auth.test.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.13.0"
+  }
+}
